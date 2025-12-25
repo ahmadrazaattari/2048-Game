@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-dark">
+
+    <div class="main-vessel">
+        <div class="level-line-container">
+            <div id="level-line"></div>
+        </div>
+
+        <div class="header">
+            <div class="title-area">
+                <h1 id="title-text">2048</h1>
+                <div id="status-tag" style="font-size: 10px; font-weight: 800;">LEVEL 1:</div>
+            </div>
+            <div class="score-row">
+                <div class="score-pill">
+                    <div class="pill-label">REMARKS</div>
+                    <div id="score" class="pill-val">0</div>
+                </div>
+                <div class="score-pill">
+                    <div class="pill-label">HIGH SCORE</div>
+                    <div id="best" class="pill-val">0</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="theme-strip">
+            <button class="theme-btn" onclick="setTheme('light')">LIGHT</button>
+            <button class="theme-btn" onclick="setTheme('dark')">DARK</button>
+            <button class="theme-btn" onclick="setTheme('neon')">NEON</button>
+            <button class="theme-btn" onclick="setTheme('transparent')">GLASS</button>
+            <button class="theme-btn" onclick="setTheme('rainbow')">RAINBOW</button>
+        </div>
+
+        <div class="arena" id="arena">
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+        </div>
+
+        <div class="control-grid">
+            <button class="btn undo" onclick="triggerUndo()">UNDO</button>
+            <button class="btn undo-all-btn" onclick="undoAll()">RESET</button>
+            <button class="btn refresh-btn" onclick="refreshSystem()">REFRESH</button>
+        </div>
+
+        <div class="meta">
+            <div id="timestamp">00:00:00</div>
+            <div id="move-dir">READY</div>
+            <div>MIND BLOWING</div>
+        </div>
+    </div>
+
+    <script src="main.mjs"></script>
+
+</body>
+
+</html>
